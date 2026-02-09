@@ -81,7 +81,7 @@
 ---
 
 <p align="center">
-  تم تطويره بكل ❤️ بواسطة <b>Hossam & Gemini Pro</b>
+  تم تطويره بكل ❤️ بواسطة <b>Abdalrhman</b>
   <br>
   <i>"قوة الأتمتة.. بين يديك"</i>
 </p>
