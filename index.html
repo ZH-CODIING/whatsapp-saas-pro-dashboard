@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp ProSaaS - Automation Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* تحريك العناصر عند التحميل */
+        .reveal-stagger > * {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: revealItem 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes revealItem {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reveal-stagger > *:nth-child(1) { animation-delay: 0.1s; }
+        .reveal-stagger > *:nth-child(2) { animation-delay: 0.2s; }
+        .reveal-stagger > *:nth-child(3) { animation-delay: 0.3s; }
+        .reveal-stagger > *:nth-child(4) { animation-delay: 0.4s; }
+
+        .logo-pulse {
+            animation: logoPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes logoPulse {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 5px rgba(34, 197, 94, 0.4)); }
+            50% { transform: scale(1.05); filter: drop-shadow(0 0 20px rgba(34, 197, 94, 0.7)); }
+        }
+
+        /* إصلاح الجسيمات لتكون ثابتة وتغطي كل السكرول */
+        .bg-particle {
+            position: fixed; /* تم التغيير لضمان الثبات */
+            border-radius: 50%;
+            background: linear-gradient(to right, rgba(34,197,94,0.15), rgba(59,130,246,0.15));
+            filter: blur(80px);
+            z-index: -1;
+            animation: floatParticle 25s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes floatParticle {
+            0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            33% { transform: translate(10vw, 10vh) rotate(120deg) scale(1.2); }
+            66% { transform: translate(-5vw, 20vh) rotate(240deg) scale(0.8); }
+            100% { transform: translate(0, 0) rotate(360deg) scale(1); }
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { 
+            background: rgba(34, 197, 94, 0.2); 
+            border-radius: 10px; 
+        }
+        .dark ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#fafafa] dark:bg-[#050505] text-slate-900 dark:text-slate-100 selection:bg-green-500/30 min-h-screen">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "WhatsApp SaaS Pro Dashboard",
+  "description": "A comprehensive React-based management dashboard for WhatsApp SaaS automation, featuring authentication, session management, and bulk messaging tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
